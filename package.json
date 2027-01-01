@@ -1,6 +1,6 @@
 {
   "name": "ollieos_pkgbuild",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "private": true,
   "main": "./lib/pkgbuild.webpack.js",
   "author": "obfuscatedgenerated",
